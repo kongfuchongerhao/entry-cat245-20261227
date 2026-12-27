@@ -16,12 +16,12 @@
 - **current_submissions**: `292`
 - **opens_at_cst**: `2026-12-27 16:05 CST`
 - **accepting_submissions**: `true`
-- **build_session_start_cst**: `TODO fill: first build-session start, must be >= opens_at_cst`
+- **build_session_start_cst: 2026-12-27 17:35 CST
 - **deadline_cst**: `2026-12-30 16:05 CST`
 - **budget_cap_usd**: `1.00`
 
 ## Gate 1: 评分函数与 SOTA 摸底（目标 = `Rank #paidPlaces`，非 baseline）
-- **scoring_formula**: `judge (program/v1) — TODO: fill exact formula from rules`
+- **scoring_formula**: `blind_swiss judge, tie bytes lower`
 - **tie_break**: `bytes (lower)`
 - **judge_visibility**: `blind_swiss`
 - **leader_1_score**: `BLIND_WITHHELD`
@@ -43,8 +43,8 @@
 | v1 | `n/a image blind` | `n/a image blind` | `n/a image blind` | `0.00` | `n/a image blind` |
 
 ## Gate 3: 终审签批（pre-review → 总包 → final preflight）
-- **submission_commit**: `PENDING_LOCK`
+- **submission_commit**: `98b99a620988af99255766f0e98669484c5ecff1`
 - **review_round**: `1`
-- **dead_ui_and_exploit_tested**: `n/a image blind`
+- **dead_ui_and_exploit_tested**: `N/A`
 - **manager_verdict**: `PENDING`
 - **manager_notes**: `n/a image blind`
