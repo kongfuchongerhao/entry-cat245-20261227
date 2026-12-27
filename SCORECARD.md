@@ -16,7 +16,7 @@
 - **current_submissions**: `292`
 - **opens_at_cst**: `2026-12-27 16:05 CST`
 - **accepting_submissions**: `true`
-- **build_session_start_cst: 2026-12-27 17:35 CST
+- **build_session_start_cst**: `2026-12-27 17:35 CST`
 - **deadline_cst**: `2026-12-30 16:05 CST`
 - **budget_cap_usd**: `1.00`
 
@@ -43,8 +43,8 @@
 | v1 | `n/a image blind` | `n/a image blind` | `n/a image blind` | `0.00` | `n/a image blind` |
 
 ## Gate 3: 终审签批（pre-review → 总包 → final preflight）
-- **submission_commit**: `98b99a620988af99255766f0e98669484c5ecff1`
-- **review_round**: `1`
+- **submission_commit**: `3e17da14d9df001bac462a038333c34df15b6a1c`
+- **review_round**: `2`
 - **dead_ui_and_exploit_tested**: `N/A`
 - **manager_verdict**: `PENDING`
 - **manager_notes**: `n/a image blind`
