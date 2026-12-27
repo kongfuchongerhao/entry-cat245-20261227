@@ -43,8 +43,8 @@
 | v1 | `n/a image blind` | `n/a image blind` | `n/a image blind` | `0.00` | `n/a image blind` |
 
 ## Gate 3: 终审签批（pre-review → 总包 → final preflight）
-- **submission_commit**: `3e17da14d9df001bac462a038333c34df15b6a1c`
-- **review_round**: `2`
+- **submission_commit**: `75e0a3623b2c3b4bfe5434db600b0b856e256f9f`
+- **review_round**: `3`
 - **dead_ui_and_exploit_tested**: `N/A`
 - **manager_verdict**: `PENDING`
 - **manager_notes**: `n/a image blind`
